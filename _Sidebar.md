@@ -1,11 +1,14 @@
+# Walkthrough
+1. [[CDS Hooks Sandbox Walkthrough]]
+
 # Tech Introduction
-1. [[Tech Introduction]]
+2. [[Tech Introduction]]
 
 # Main Components
-2. [[Actions]]
+3. [[Actions]]
 
-3. [[Components (UI)]]
+4. [[Components (UI)]]
 
-4. [[Reducers]]
+5. [[Reducers]]
 
-5. [[Data Retrieval Helpers]]
+6. [[Data Retrieval Helpers]]
