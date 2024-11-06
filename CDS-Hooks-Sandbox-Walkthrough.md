@@ -1,5 +1,5 @@
 ## 1. Landing on the Sandbox
-When you access the [CDS Hooks Sandbox](https://cds-hooks.sandbox.org/), you’ll arrive at the main dashboard. This dashboard simulates the experience of using Clinical Decision Support (CDS) Hooks in an Electronic Health Record (EHR) system. It includes panels for FHIR server settings, CDS service configurations, and various hooks for testing.
+When you access the [CDS Hooks Sandbox](https://sandbox.cds-hooks.org/), you’ll arrive at the main dashboard. This dashboard simulates the experience of using Clinical Decision Support (CDS) Hooks in an Electronic Health Record (EHR) system. It includes panels for FHIR server settings, CDS service configurations, and various hooks for testing.
 
 ## 2. Overview of Each Component
 - **Top Menu Navigation:**
