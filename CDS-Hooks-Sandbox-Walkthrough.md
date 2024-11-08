@@ -93,8 +93,9 @@ When you access the [CDS Hooks Sandbox](https://sandbox.cds-hooks.org/), you’l
 
 ## 7. Changing the FHIR Server
 1. Select the **Change FHIR Server** option from the settings menu (⚙️ icon at the top right).
-2. Enter a new FHIR server URL.
+2. Enter a new FHIR server URL (for example: https://launch.smarthealthit.org/v/r4/fhir is a FHIR R4 server).
 3. Click **Next** to apply the change, connecting the Sandbox to the new server.
+4. You can find patients by last name with a search like https://launch.smarthealthit.org/v/r4/fhir/Patient?given=Chris. (15af1070-1ad4-4800-bd3f-f6a70ff55dac is one of the FHIR Patient IDs returned by this search).
 
 ## 8. Adding CDS Services
 1. Select the **Add CDS Services** option from the settings menu (⚙️ icon at the top right).
