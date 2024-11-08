@@ -43,7 +43,7 @@ When you access the [CDS Hooks Sandbox](https://sandbox.cds-hooks.org/), you’l
 
 1. Navigate to the **`Rx View`** tab.
 2. Select the cms-price-check (`https://sandbox-services.cds-hooks.org/cds-services/cms-price-check`) from the `select a service` dropdown located in the developer panel.
-3. Search for `Fentanyl 0.2 MG Sublingual Tablet` in the `Medication` form input.
+3. Search for `Fentanyl` Choose dose of `0.2 MG` and route of `Sublingual Tablet` in the `Medication` form input.
 4. View the results. You should see something like the following:
 
 ![Screenshot 2024-11-06 at 10 45 07 AM](https://github.com/user-attachments/assets/e60957fe-9fb5-43d7-9c60-4c53f0436e2d)
