@@ -3,7 +3,7 @@ When you access the [CDS Hooks Sandbox](https://sandbox.cds-hooks.org/), you’l
 
 ## 2. Overview of Each Component
 - **Top Menu Navigation:**
-  - **Hooks Tabs:** Displays the available CDS Hooks for testing, such as `patient-view`, `order-select`, and `order-sign`.
+  - **Hooks Tabs:** Displays the available CDS Hooks for testing, such as those corresponding to `patient-view`, `order-select`, and `order-sign`.
   - **Settings Menu:** Access by selecting the ⚙️ icon located at the top right of the page. It provides options for:
     - **Add CDS Services:** Add new CDS services by entering a discovery URL. Refer to the [discovery documentation](https://cds-hooks.hl7.org/2.0/#discovery) for more details.
     - **Configure CDS Services:** Manage active CDS services, enabling or disabling them as needed.
